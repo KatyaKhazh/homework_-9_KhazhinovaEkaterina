@@ -1,0 +1,15 @@
+signature,count
+Normal Traffic,11
+HTTP Request,8
+SQL Injection,6
+XSS Attack,5
+Successful Login,5
+Brute Force,4
+DDoS Attack,3
+Malware Detection,3
+Unauthorized Access,3
+Data Exfiltration,3
+Port Scan,3
+File Access,3
+Database Query,2
+File Upload,1
